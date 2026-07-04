@@ -1,0 +1,36 @@
+{
+  "title": "SonarQube di Kubernetes (Manifest YAML)",
+  "description": "Deploy SonarQube Community Edition ke Kubernetes menggunakan manifest YAML biasa (Deployment, Service, PVC)",
+  "details": {
+    "steps": [
+      {
+        "title": "Deploy SonarQube ke Kubernetes",
+        "text": "step1/text.md"
+      },
+      {
+        "title": "Expose & Verifikasi",
+        "text": "step2/text.md"
+      },
+      {
+        "title": "Scan Project & Cleanup",
+        "text": "step3/text.md"
+      }
+    ],
+    "intro": {
+      "text": "intro.md"
+    },
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  },
+  "environment": {
+    "uilayout": "terminal",
+    "showdashboard": true,
+    "dashboards": [
+      { "name": "SonarQube", "port": 30900 }
+    ]
+  }
+}
